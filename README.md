@@ -1,13 +1,12 @@
-# HR Management Platform
+# Orange Cloud HR
 
-<p align="center">
-  <img src="public/logo.svg" alt="Orange Cloud HR" width="72" height="72" />
-</p>
+[**Mở cổng HR**](https://hrm.orangecloud.vn/) &nbsp; · &nbsp; [10 module nghiệp vụ](#10-module-nghiệp-vụ) · [Kiến trúc kỹ thuật](#kiến-trúc-kỹ-thuật) · [Quick start (kỹ thuật)](#quick-start-kỹ-thuật)
 
-<p align="center">
-  <strong>Cổng nhân sự nội bộ cho doanh nghiệp Việt Nam</strong><br/>
-  Nghỉ phép · Công tác · Lương · Tuyển dụng · OKR · Đào tạo — một nền tảng
-</p>
+Một cổng làm việc cho nhân viên, quản lý, HR và kế toán. Mỗi vai trò có quyền riêng trong quy trình đề nghị, phê duyệt và đối soát.
+
+Vietnamese HR portal for employee self-service, leave, travel, payroll, recruitment, training and OKRs. Built on Cloudflare Workers.
+
+> **Bắt đầu** · Theo dõi một đơn nghỉ phép từ lúc nhân viên gửi đến lúc quản lý duyệt, rồi đối chiếu dữ liệu mà từng vai trò được xem.
 
 <p align="center">
   <a href="https://hrm.orangecloud.vn"><img src="https://img.shields.io/badge/Live-hrm.orangecloud.vn-E04E00?style=for-the-badge" alt="Live demo" /></a>
